@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main() {
+    int score;
+
+    printf("Enter student score: ");
+    scanf("%d", &score);
+
+    printf("Recorded score: %d\n", score);
+    return 0;
+}
