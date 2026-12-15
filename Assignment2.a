@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+    int marks = 62;
+
+    printf("Checking lab eligibility...\n");
+    if (marks >= 75) {
+        printf("Eligible for honors lab.\n");
+    } else {
+        printf("Not eligible yet (minimum 75 required).\n");
+    }
+
+    return 0;
+}
