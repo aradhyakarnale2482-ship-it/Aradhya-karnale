@@ -6,6 +6,24 @@ Roll No/PRN : 99
 Branch : CSE , Div:A
 Subject : Pragramming Through Problem Solving (PPS) 
 https://github.com/aradhyakarnale2482-ship-it
+📂 Repository Structure
+assignment1_a.c - Syntax error fix (missing ; and &)
+assignment1_b.c - Logical error fix (= vs ==)
+assignment1_c.c - Infinite loop fix (count++ to count--)
+assignment2.c - Basic File I/O (Write & Read)
+assignment3.c - Multiple Student Records Handling via Loops
+assignment5.c - AI-commented version of Assignment 3
+🎯 Learning Objectives
+Understand C programming fundamentals.
+Identify and fix syntax and logical errors.
+Learn file handling operations in C.
+Manage multiple student records using loops.
+Understand Git and GitHub version control.
+🛠️ Technologies Used
+C Programming
+Git
+GitHub : https://github.com/Ayush1046
+AI-assisted debugging
 
 Report & Repository Structure Overview
 
@@ -20,3 +38,4 @@ Assignment 4 (GitHub Version Control): Repository setup, file organization, and 
 Assignment 5 (AI Code Documentation): assignment5.c providing clear, line-by-line comments explaining file I/O functions (fopen, fprintf, fgets, fclose).
 
 Final Reflection: A short summary of what you learned about AI-assisted debugging, persistent file storage, and Git version control.
+thank you..!!
