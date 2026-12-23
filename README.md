@@ -22,7 +22,6 @@ Understand Git and GitHub version control.
 🛠️ Technologies Used
 C Programming
 Git
-GitHub : https://github.com/Ayush1046
 AI-assisted debugging
 
 Report & Repository Structure Overview
